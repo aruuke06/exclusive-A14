@@ -1,0 +1,27 @@
+<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80.000000" height="80.000000" fill="none" customFrame="#000000">
+	<defs>
+		<clipPath id="clipPath_8">
+			<rect width="80.000000" height="80.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_9">
+			<rect width="40.000000" height="40.000000" x="20.000000" y="20.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="Services" width="80.000000" height="80.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<g id="Group 1000005938" customFrame="url(#clipPath_8)">
+		<rect id="Group 1000005938" width="80.000000" height="80.000000" x="0.000000" y="0.000000" />
+		<path id="Ellipse 6" d="M80 40C80 62.0914 62.0914 80 40 80C17.9086 80 0 62.0914 0 40C0 17.9086 17.9086 0 40 0C62.0914 0 80 17.9086 80 40ZM10.9071 40C10.9071 56.0675 23.9325 69.0929 40 69.0929C56.0675 69.0929 69.0929 56.0675 69.0929 40C69.0929 23.9325 56.0675 10.9071 40 10.9071C23.9325 10.9071 10.9071 23.9325 10.9071 40Z" opacity="0.300000012" fill="rgb(47,46,48)" fill-rule="nonzero" />
+		<circle id="Ellipse 5" cx="40" cy="40" r="29" fill="rgb(0,0,0)" />
+	</g>
+	<g id="icon-delivery" clip-path="url(#clipPath_9)" customFrame="url(#clipPath_9)">
+		<rect id="icon-delivery" width="40.000000" height="40.000000" x="20.000000" y="20.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+		<path id="Vector" d="M20 20L60 20L60 60L20 60L20 20Z" fill-rule="nonzero" />
+		<path id="Vector" d="M31.6663 51.6667C29.8254 51.6667 28.333 50.1743 28.333 48.3333C28.333 46.4924 29.8254 45 31.6663 45C33.5073 45 34.9997 46.4924 34.9997 48.3333C34.9997 50.1743 33.5073 51.6667 31.6663 51.6667Z" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M48.3333 51.6667C46.4924 51.6667 45 50.1743 45 48.3333C45 46.4924 46.4924 45 48.3333 45C50.1743 45 51.6667 46.4924 51.6667 48.3333C51.6667 50.1743 50.1743 51.6667 48.3333 51.6667Z" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M28.333 48.3335L26.9997 48.3335C25.8951 48.3335 24.9997 47.4381 24.9997 46.3335L24.9997 41.6668M23.333 28.3335L39.6663 28.3335C40.7709 28.3335 41.6663 29.2289 41.6663 30.3335L41.6663 48.3335M34.9997 48.3335L44.9997 48.3335M51.6663 48.3335L52.9997 48.3335C54.1042 48.3335 54.9997 47.4381 54.9997 46.3335L54.9997 38.3335L50.5823 30.9712C50.2208 30.3688 49.5698 30.0002 48.8673 30.0002L41.6663 30.0002M54.9997 38.3335L41.6663 38.3335" fill-rule="nonzero" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M28 48L26.6667 48C25.5621 48 24.6667 47.1046 24.6667 46L24.6667 41.3333M23 28L39.3333 28C40.4379 28 41.3333 28.8954 41.3333 30L41.3333 48M35 48L44.6667 48M52 48L52.6667 48C53.7712 48 54.6667 47.1046 54.6667 46L54.6667 38L50.2493 30.6377C49.8878 30.0353 49.2368 29.6667 48.5343 29.6667L41.3333 29.6667M54.6667 38L41.3333 38" fill-rule="nonzero" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M25 31.8181L31.6667 31.8181" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M21.8184 35.4546L28.485 35.4546" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+		<path id="Vector" d="M25 39.0908L31.6667 39.0908" stroke="rgb(249.688,249.688,249.688)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+	</g>
+</svg>

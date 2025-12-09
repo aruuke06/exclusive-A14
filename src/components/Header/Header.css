@@ -1,0 +1,101 @@
+.top-bar {
+    margin: 0 auto;
+    width: 1450px;
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+  position: relative;
+}
+
+.shop-now {
+  color: #00aaff;
+  margin-left: 5px;
+}
+
+.lang {
+  position: absolute;
+  right: 40px;
+  top: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+/* Основной Header */
+.header {
+    margin: auto;
+  width: 1330px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  border-bottom: 1px solid #e5e5e5;
+  font-family: sans-serif;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  padding-bottom: 4px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  border-bottom: 2px solid black;
+}
+
+/* Правая часть */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box {
+  background: #f5f5f5;
+  padding: 10px 15px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 180px;
+}
+
+.svg-icon {
+  opacity: 0.6;
+}
+
+/* Иконки справа */
+.icon {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  opacity: 0.5;
+}
