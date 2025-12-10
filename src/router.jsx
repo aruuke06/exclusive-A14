@@ -3,7 +3,8 @@ import Layout from "./components/Layout/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import Sing from "./pages/Sing";
+import Sign from "./pages/Sign";
+import Login  from "./pages/Login";
 
 
 const myRouter = createBrowserRouter([
@@ -26,8 +27,13 @@ const myRouter = createBrowserRouter([
                },
 
                 {
-                path:"sing",
-                element:<Sing/>
+                path:"sign",
+                element:<Sign/>
+               },
+
+               {
+                path:"login",
+                element:<Login/>
                },
 
 

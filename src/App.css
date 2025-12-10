@@ -1,5 +1,10 @@
 body {
-    background-color: rgb(76, 65, 65);
         font-family: sans-serif;
 
+}
+
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
 }

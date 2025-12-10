@@ -1,0 +1,43 @@
+.banner {
+    width: 1350px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+
+    .sidebar {
+        width: 217px;
+        border-right: 1px solid gray;
+
+        ul {
+            list-style: none;
+            display: flex;
+           gap: 12px;
+           flex-direction: column;
+           height: 344px;
+           overflow-y: scroll;
+            li {
+                color: (--Text2, rgba(0, 0, 0, 1));
+
+                font-family: Poppins;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                letter-spacing: 0%;
+                text-align: center;
+            }
+        }
+    }
+
+    .carusel {
+        max-width: 892px;
+        height: 344px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+}

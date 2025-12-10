@@ -21,7 +21,7 @@ function Header() {
             <Link to="/">Home</Link>
             <Link to="/contact">Contact</Link>
             <Link to="/about">About</Link>
-            <Link to="/sing">Sign Up</Link>
+            <Link to="/sign">Sign Up</Link>
           </nav>
         </div>
 

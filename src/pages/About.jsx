@@ -16,7 +16,7 @@ import image14 from "../assets/image/img11.svg"
 
 function About() {
   return (
-    <div className="about">
+    <header className="about">
       {/* Section for "Our Story" */}
       <div className="noy">
         <p>   <span className="span">Our Story</span> <br />
@@ -121,7 +121,7 @@ function About() {
 
 </div>
 
-    </div>
+    </header>
   );
 }
 
