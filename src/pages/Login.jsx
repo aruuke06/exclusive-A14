@@ -16,11 +16,13 @@ function Login() {
           <p>Enter your details below</p>
 
           <input type="text" placeholder="Name" />
-          <input type="text" placeholder="Email or Phone Number" />
           <input type="password" placeholder="Password" />
 
-          <button className="createBt">Log In</button>
-          <p>Forget Password?</p>
+          <div className="bul">
+            <button className="createBt">Log In</button>
+            <p>Forget Password?</p>
+          </div>
+
 
 
         </div>

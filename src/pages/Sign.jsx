@@ -30,7 +30,7 @@ function Sign() {
 
         <p className="loginText">
           Already have account?{" "}
-          <Link to="/login" className="loginLink">Log in</Link>
+          <Link to="/login"C className="loginLink">Log in</Link>
         </p>
       </div>
     </div>

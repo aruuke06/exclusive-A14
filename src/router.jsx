@@ -5,6 +5,8 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Sign from "./pages/Sign";
 import Login  from "./pages/Login";
+import Like from "./pages/Like"
+import Cart from "./pages/Cart"
 
 
 const myRouter = createBrowserRouter([
@@ -34,6 +36,18 @@ const myRouter = createBrowserRouter([
                {
                 path:"login",
                 element:<Login/>
+               },
+
+               
+               {
+                path:"like",
+                element:<Like/>
+               },
+
+               
+               {
+                path:"cart",
+                element:<Cart/>
                },
 
 
